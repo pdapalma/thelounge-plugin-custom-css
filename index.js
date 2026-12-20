@@ -8,11 +8,11 @@ module.exports = {
         const pluginDir = api.Config.getPersistentStorageDir();
 
         const cssDir = path.resolve(
-            pluginDir, "..", "..", "..", "custom-css"
+            pluginDir, "..", "..", "custom-css"
         );
 
         const cssFile = path.join(cssDir, "style.css");
-        const linkFile = path.join(pluginDir, "style.css");
+        const linkFile = path.join(__dirname, "style.css");
         const defaultFile = path.join(__dirname, "default.css");
 
         try {
