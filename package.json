@@ -1,6 +1,6 @@
 {
   "name": "thelounge-plugin-custom-css",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Persistent global custom CSS for The Lounge",
   "main": "index.js",
   "license": "MIT",
